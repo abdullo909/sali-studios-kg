@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sali-studios-kg
+    runtime: static
+    buildCommand: npm ci && npm run build:render
+    staticPublishPath: ./out
+    autoDeployTrigger: commit
